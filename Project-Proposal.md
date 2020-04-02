@@ -46,7 +46,7 @@ This game will run on Windows 10 and will have a GUI interface designed with Jav
 
 ### B-Level
 
-* Animations, Sound effects, and music
+* Animations, Sound effects, and Music
 
 ### A-Level
 
