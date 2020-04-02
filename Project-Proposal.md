@@ -10,7 +10,7 @@ Welcome to the Tank Slayer Arena! Your objective: survive. You must take control
 
 ### Game Play:
 
-The game will begin after clicking on "New Game," choosing a difficulty, and entering a name. The game start by spawning you in the arena against the first wave of enemy tanks. All subsequent waves begin once all the enemies from the previous wave are defeated. Each tank, including your own has only so many shots it can take before blowing up. In order to become the Tank Slayer champion, you must maneuver your tank about the arena and all the waves of enemy tanks without dying, yourself.
+The game will begin after clicking on "New Game," choosing a difficulty, and entering a name. The game starts by spawning you in the arena against the first wave of enemy tanks. All subsequent waves begin once all the enemies from the previous wave are defeated. Each tank, including your own has only so many shots it can take before blowing up. In order to become the Tank Slayer Champion, you must maneuver your tank about the arena and defeat all the waves of enemy tanks without dying, yourself.
 
 ### Point System:
 
@@ -41,12 +41,13 @@ This game will run on Windows 10 and will have a GUI interface designed with Jav
   * Attack function for player and computer tanks
 * Difficulty Levels
   * Different obstacle and barrier layout for each
-  * Different kinds and numbers of enemy tanks
 * Basic game play (few animations)
 
 ### B-Level
 
 * Animations, Sound effects, and Music
+* Difficulty Levels
+  * Different kinds and numbers of enemy tanks for each difficulty
 
 ### A-Level
 
