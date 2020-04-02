@@ -26,7 +26,7 @@ This game will run on Windows 10 and will have a GUI interface designed with Jav
 
 ## Sketch
 
-![Sketch](/GroupProject/images/Sketch.png)
+![Sketch](/Team3_Repository/images/Sketch.png)
 
 ## Features
 
