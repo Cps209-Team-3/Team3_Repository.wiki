@@ -8,6 +8,8 @@ Welcome to the Tank Slayer Arena! Your objective: survive. You must take control
 
 ## Game Details
 
+![Tank Game Image](GameSketch.png)
+
 ### Game Play:
 
 The game will begin after clicking on "New Game," choosing a difficulty, and entering a name. The game starts by spawning you in the arena against the first wave of enemy tanks. All subsequent waves begin once all the enemies from the previous wave are defeated. Each tank, including your own has only so many shots it can take before blowing up. In order to become the Tank Slayer Champion, you must maneuver your tank about the arena and defeat all the waves of enemy tanks without dying, yourself.
