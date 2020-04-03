@@ -8,7 +8,7 @@ Welcome to the Tank Slayer Arena! Your objective: survive. You must take control
 
 ## Game Details
 
-![Tank Game Image](https://github.com/Cps209-Team-3/Team3_Repository/Code/GameSketch.png)
+![Tank Game Image](https://github.com/Cps209-Team-3/Team3_Repository/GameSketch.png)
 
 ### Game Play:
 
