@@ -9,4 +9,5 @@ Date | Items Accomplished | Time Spent (hours)
 4/1/2020 | Second team meeting with Andrew, Brandon, and Austin. We nailed down ideas for our tank Game and settled on some roles to suffice us for awhile | 1
 4/3/2020 | Meeting with Dr. Schaub. We gave an oral overview of our project. | 1/2
 4/6/2020 | Team meeting about Game Specification for the Design Phase. | 1/2
+4/6/2020 | Created source java file in the code section of GitHub repository | 1
 
