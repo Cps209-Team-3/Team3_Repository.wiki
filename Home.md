@@ -8,6 +8,7 @@ Welcome to the Team3_Repository wiki!
 
 * [DislerJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/DislerJournal)
 * [JamesJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/JamesJournal)
+* [PenningtonJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/PenningtonJournal)
 * [SwainJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/SwainJournal)
 
 ## Design
