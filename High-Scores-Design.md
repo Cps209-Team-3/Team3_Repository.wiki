@@ -1,4 +1,4 @@
-** Notes
+**Notes
 + Instance variable that holds a list of players' names and highscores.
 + methods to add new player and high score.
 + load and save high scores
