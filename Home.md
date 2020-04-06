@@ -9,3 +9,11 @@ Welcome to the Team3_Repository wiki!
 * [DislerJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/DislerJournal)
 * [JamesJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/JamesJournal)
 * [SwainJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/SwainJournal)
+
+## Design
+
+* [Game Specification](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Game-Specification)
+* [Game Object Model](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Game-Object-Model)
+* [High Scores](https://github.com/Cps209-Team-3/Team3_Repository/wiki/High-Scores)
+* [Serialization](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Serialization)
+* [Road Map](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Road-Map)
