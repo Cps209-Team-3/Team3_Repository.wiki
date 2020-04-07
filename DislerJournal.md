@@ -10,4 +10,5 @@ Date | Items Accomplished | Time Spent (hours)
 4/3/2020 | Meeting with Dr. Schaub. We gave an oral overview of our project. | 1/2
 4/6/2020 | Team meeting about Game Specification for the Design Phase. | 1/2
 4/6/2020 | Created source java file in the code section of GitHub repository | 1
+4/7/2020 | Wrote Serialization, Deserialization, Load, and Save methods | 1 1/2
 
