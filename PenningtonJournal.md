@@ -1,4 +1,4 @@
-**Current Runtime: ** 195 minutes/3 hours 15 minutes
+**Current Runtime:** 195 minutes/3 hours 15 minutes
 
 |Dates|Accomplished|Time Spent|
 |---|---|---|
