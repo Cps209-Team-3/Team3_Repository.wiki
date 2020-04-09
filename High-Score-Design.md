@@ -4,7 +4,8 @@
 + load and save high scores
 + Unit tests
 + links to High Score Class and unit tests
-  + [HighScores.java](blob/master/Tank_Game/src/main/java/model/HighScores.java
+  + [HighScores.java](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/src/main/java/model/HighScores.java)
+  + [PlayerData.java](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/src/main/java/model/PlayerData.java)
 + Pencil sketch of two screens:
   + High score screen
   + screen to prompt user for name at the end of the game
