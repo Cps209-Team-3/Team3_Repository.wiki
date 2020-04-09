@@ -17,7 +17,7 @@ Difficulty Levels | Required | James/Pennington |
 About Screen | Required | Swain |
 Sound Effects | Required | Pennington |
 Music | Optional | Pennington | 
-Advanced Animations | Optional | James/Pennington |  
+Advanced Animations | Optional | James/Pennington | 
 Cheat Mode | Required | James/Pennington | 
 
 ---

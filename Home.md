@@ -14,7 +14,7 @@ Welcome to the Team3_Repository wiki!
 ## Design
 
 * [Game Specification](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Game-Specification)
-* [Game Model](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Game-Object-Model)
-* [High Score Design](https://github.com/Cps209-Team-3/Team3_Repository/wiki/High-Scores)
-* [Serialization Design](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Serialization)
+* [Game Model](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Game-Model)
+* [High Score Design](https://github.com/Cps209-Team-3/Team3_Repository/wiki/High-Score-Design)
+* [Serialization Design](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Serialization-Design)
 * [Road Map](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Road-Map)
