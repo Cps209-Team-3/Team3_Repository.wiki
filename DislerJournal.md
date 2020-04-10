@@ -12,4 +12,9 @@ Date | Items Accomplished | Time Spent (hours)
 4/6/2020 | Created source java file in the code section of GitHub repository | 1
 4/7/2020 | Wrote Serialization, Deserialization, Load, and Save methods | 1 1/2
 4/8/2020 | Short meeting with Austin and Andrew over model design diagram | 1/4
+4/10/2020 | Design meeting | 3/4
+
+Overall Time Spent |
+-----|
+7 1/2 Hours|
 
