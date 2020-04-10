@@ -3,8 +3,9 @@
 ## Tanks and Walls
 
 ### Tanks
-* Player
-* Enemy
+#### Player
+
+#### Enemy
 
 ### Walls
 
