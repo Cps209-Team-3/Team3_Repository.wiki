@@ -2,9 +2,9 @@
 
 ## Tanks and Walls
 
-### Player Tank
-
-### Enemy Tanks
+### Tanks
+* Player
+* Enemy
 
 ### Walls
 
@@ -13,5 +13,3 @@
 ## Game Controls
 
 ## Level Design
-
-## 
