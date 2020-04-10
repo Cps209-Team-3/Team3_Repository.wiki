@@ -6,3 +6,4 @@
 | 7/4/2020 | Started Chart for Game Design | 0.7 | 2.7 |
 | 8/4/2020 | Continued Chart | 1 | 3.7 |
 | 9/4/2020 | Created Tank, Wall, & Bullet classes | 0.6 | 4.3 |
+| 10/4/2020 | Discussing game specification details. | 0.75 | 5.05 |
