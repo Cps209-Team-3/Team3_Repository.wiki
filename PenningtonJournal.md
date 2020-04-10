@@ -1,6 +1,6 @@
-**Time Left:** 55 hours and 2 minutes
+**Time Left:** 54 hours and 2 minutes
 
-Current Runtime: 298 minutes/4 hours 58 minutes
+Current Runtime: 358 minutes/5 hours 58 minutes
 
 
 |Dates|Accomplished|Time Spent|
