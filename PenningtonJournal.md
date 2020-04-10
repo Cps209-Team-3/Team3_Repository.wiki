@@ -12,3 +12,4 @@ Current Runtime: 298 minutes/4 hours 58 minutes
 |4/7/20|Choosing SFX and Music|60 minutes|
 |4/7/20|Game Design Diagram Meeting|43 minutes|
 |4/8/20|Game Design Diagram Meeting #2|60 minutes| 
+|4/9/20|Creating Tank Sprites|60 Minutes|
