@@ -1,4 +1,4 @@
-# Tank Slayer Game Specification
+# Tank Attack Arena Game Specification
 
 ## Tanks and Walls
 
