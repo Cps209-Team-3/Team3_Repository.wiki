@@ -26,6 +26,7 @@ The player will control their tank using the WASD keys and their mouse. WASD wil
 * D: Rotate right (clockwise)
 * Mouse: Cannon aims towards where the cursor is positioned on the game screen
 * Right-Click: Cannon fires a bullet toward the postition the cursor at the time it was clicked
+
 ![Cannon Firing](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/cannonfiresprites.gif)
 
 ## Difficulty
