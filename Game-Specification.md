@@ -3,9 +3,14 @@
 ## Tanks and Walls
 
 ### Tanks
+
 #### Player
-Hello, there
+
+![Player Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/bluetankv1wider.gif)
+
 #### Enemy
+
+![Enemy Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/greentankv1wider.gif)
 
 ### Walls
 
