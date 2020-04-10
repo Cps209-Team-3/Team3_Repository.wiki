@@ -11,6 +11,6 @@
 
 ## Sketches
 
-+ Pencil sketch of two screens:
-  + High score screen
-  + screen to prompt user for name at the end of the game
+High score screen
+
+Screen to prompt user for name at the end of the game

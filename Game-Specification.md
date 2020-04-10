@@ -14,6 +14,14 @@ Enemy tanks will travel throughout the arena based on the state they are in. The
 
 Walls will be used to design the arena layout for each level. They will be placed in specific locations determined by which level the Player is currently playing in.
 
+### Art Design
+
+
+
+### Story
+
+
+
 ### Game Play
 
 In Tank Attack Arena, the player has control of a tank with a functional rotating cannon. The objective is to survive as many waves of enemy tanks as possible. The waves won't stop until your tank is destroyed. You earn points by defeating enemies and completing a wave. In order to defeat the enemy tanks, you need to maneuver the arena, aim your cannon at them, and fire. If your bullet comes in contact with an enemy, the enemy will be destroyed. The game ends once the player's tank has been destroyed, which only takes one hit from the enemy.
@@ -28,9 +36,7 @@ The player will control their tank using the WASD keys and their mouse. WASD wil
 * D: Rotate right (clockwise)
 * Mouse: Cannon aims towards where the cursor is positioned on the game screen
 * Right-Click: Cannon fires a bullet towards the postition of the cursor at the time it was clicked
-* Firing animation:
-
-![Cannon Firing](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/cannonfiresprites.gif)
+* Firing animation: ![Cannon Firing](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/cannonfiresprites.gif)
 
 ### Difficulty
 
@@ -45,20 +51,32 @@ The separate level designs are determined by what difficulty is chosen before th
 Each time you defeat an enemy tank, you gain points. Once an entire wave has been completed, you will gain bonus points based on the number of enemies defeated in that wave.
 
 * Tank - 25 points
-* Wave completed - 50% of points gained in that wave added on top of those points gained
+* Wave completed - 50% of points gained in that wave added on top of the points gained that wave
 
 Total points increases with every tank defeated when it is defeated. The wave bonus is added only if a wave is completed.
 
 Process: Total points + tank defeated (25). After wave completed: tanks defeated in the wave times the wave bonus ((# of tanks * 25) * .5) + Total points.
 
-### Title Screen
-
-### High Score Screen
-
-### Help Screen
-
-### About Screen
-
 ### Cheat Mode
 
 The Cheat Mode for this game will simply not allow the Player tank to die. All bullets from enemy tanks will not destroy the Player's tank.
+
+### Title Screen
+
+The Title Screen will feature five buttons: New Game, Load Game, Help, About, and High Scores. The New Game button will display a new screen that allows the player to choose which difficulty they desire to play. After choosing their difficulty, it will show another screen that allows the user to customize the tank they will use. After customization, they will have to press the Start button found at the top of the screen which will start the game. The Load Game button will resume the game that was previously being played that had not been finished. The Help button will open the Help Screen, the About button will open the About Screen, and the High Scores button will open the High Scores Screen. Each screen, except the Title Screen, will have a Back button that will display the screen previously shown.
+
+### Help Screen
+
+The Help Screen will have explanations for player tank controls, enemy tank behavior, power-ups, and scoring. There will be slides dedicated to each section with word explanations along with visual aid. Buttons found to the left and right of the slides can be used to move between the slides.
+
+### About Screen
+
+The About Screen will list the developers who made the game and the story of the game.
+
+### High Score Screen
+
+The High Score Screen will display the highest scores earned from highest to lowest.
+
+### Technical Description
+
+This game will function on a Windows platform.

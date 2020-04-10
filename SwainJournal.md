@@ -10,3 +10,4 @@
 |4/6/20|Team meeting: assigned positions|26 minutes|4 hours 37 minutes|
 |4/9/20|Wrote HighScores class and PlayerData class and corresponding test classes|1 hour 30 minutes|6 hours 7 minutes|
 |4/10/20|Group meeting: Detailed Game Specification, Discussed Serialization/Deserialization, Fleshed out classes and their funcitionalities.|45 minutes|6 hours 52 minutes|
+|4/10/20|Wrote draft of Game Specification; formatted High Score Design; added method definitions to HighScores Class to save/load list of high scores|3 hours 15 minutes|10 hours 7 minutes|
