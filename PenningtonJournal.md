@@ -1,6 +1,6 @@
-**Time Left:** 54 hours and 2 minutes
+**Time Left:** 53 hours and 20 minutes
 
-Current Runtime: 358 minutes/5 hours 58 minutes
+Current Runtime: 400 minutes/6 hours 40 minutes
 
 
 |Dates|Accomplished|Time Spent|
@@ -13,3 +13,4 @@ Current Runtime: 358 minutes/5 hours 58 minutes
 |4/7/20|Game Design Diagram Meeting|43 minutes|
 |4/8/20|Game Design Diagram Meeting #2|60 minutes| 
 |4/9/20|Creating Tank Sprites|60 Minutes|
+|4/10/20|Game Proposal Meeting|42 Minutes|
