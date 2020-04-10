@@ -9,3 +9,4 @@
 |4/6/20|Added wiki pages and edited Team 3 Home wiki|10 minutes|4 hours 11 minutes|
 |4/6/20|Team meeting: assigned positions|26 minutes|4 hours 37 minutes|
 |4/9/20|Wrote HighScores class and PlayerData class and corresponding test classes|1 hour 30 minutes|6 hours 7 minutes|
+|4/10/20|Group meeting: Detailed Game Specification, Discussed Serialization/Deserialization, Fleshed out classes and their funcitionalities.|45 minutes|6 hours 52 minutes|
