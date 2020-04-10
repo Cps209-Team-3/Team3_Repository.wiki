@@ -1,10 +1,6 @@
 # Tank Attack Arena Game Specification
 
-## Tanks and Walls
-
-### Tanks
-
-#### Player
+### Tanks and Walls
 
 The Player has control of a single tank in the arena. This tank can move about the arena and fire its cannon at the enemy tanks. Unfortunately, the Player tank can only be shot one time before being destroyed.
 
@@ -12,21 +8,17 @@ Player tank behavior explained in detail in Game Controls section.
 
 ![Player Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/greentankv1wider.gif)
 
-#### Enemy
-
 Enemy tanks will travel throughout the arena based on the state they are in. They have three states: Charge, Flee, and Pause. The enemies will be firing at the Player tank in all states. In Charge, the enemies will move towards the Player tank. In Flee, the enemies will move away from the Player tank. In Pause, they will not move but still fire at the Player tank. The movement restriction for the enemy tanks is the same as the Player tank's motion controls, found in the Game Controls section.
 
 ![Enemy Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/bluetankv1wider.gif)
 
-### Walls
-
 Walls will be used to design the arena layout for each level. They will be placed in specific locations determined by which level the Player is currently playing in.
 
-## Game Play
+### Game Play
 
 In Tank Attack Arena, the player has control of a tank with a functional rotating cannon. The objective is to survive as many waves of enemy tanks as possible. The waves won't stop until your tank is destroyed. You earn points by defeating enemies and completing a wave. In order to defeat the enemy tanks, you need to maneuver the arena, aim your cannon at them, and fire. If your bullet comes in contact with an enemy, the enemy will be destroyed. The game ends once the player's tank has been destroyed, which only takes one hit from the enemy.
 
-## Game Controls
+### Game Controls
 
 The player will control their tank using the WASD keys and their mouse. WASD will control the direction and movement of the tank itself. The tank will be restricted to moving forwards and backwards and rotating slowly left and right. The mouse will be used to aim the tank's cannon across the arena and to fire the cannon.
 
@@ -40,15 +32,15 @@ The player will control their tank using the WASD keys and their mouse. WASD wil
 
 ![Cannon Firing](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/cannonfiresprites.gif)
 
-## Difficulty
+### Difficulty
 
 There will be three difficulties to choose from after selecting "New Game" on the title screen: Easy, Medium, and Hard. Each difficulty will feature more enemy tanks and a certain arena layout. Arena Layout explained below.
 
-## Level Design
+### Level Design
 
 The separate level designs are determined by what difficulty is chosen before the game starts. For easy, there will be a simple layout of barriers in the arena that is easily navigable. Medium brings a more complicated and restrictive layout, and Hard will challenge the Player's navigational skills. Enemy tanks will spawn in different locations in each level, as well.
 
-## Scoring
+### Scoring
 
 Each time you defeat an enemy tank, you gain points. Once an entire wave has been completed, you will gain bonus points based on the number of enemies defeated in that wave.
 
@@ -59,14 +51,14 @@ Total points increases with every tank defeated when it is defeated. The wave bo
 
 Process: Total points + tank defeated (25). After wave completed: tanks defeated in the wave times the wave bonus ((# of tanks * 25) * .5) + Total points.
 
-## Title Screen
+### Title Screen
 
-## High Score Screen
+### High Score Screen
 
-## Help Screen
+### Help Screen
 
-## About Screen
+### About Screen
 
-## Cheat Mode
+### Cheat Mode
 
 The Cheat Mode for this game will simply not allow the Player tank to die. All bullets from enemy tanks will not destroy the Player's tank.
