@@ -1,33 +1,33 @@
 # Alpha  - 18 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
-Title Screen | Required | Swain |
-Help Screen | Required | Swain |
-Scoring | Required | Swain |
-Game Save/Load | Required | Disler |
-Basic Game Logic | Optional | James/Pennington |
-Basic Game Play | Optional | James/Pennington |
-Basic Animations | Optional | James/Pennington |
+Title Screen | Required | Swain | In Progress
+Help Screen | Required | Swain | In Progress
+Scoring | Required | Swain | In Progress
+Game Save/Load | Required | Disler | In Progress
+Basic Game Logic | Optional | James/Pennington | In Progress
+Basic Game Play | Optional | James/Pennington | In Progress
+Basic Animations | Optional | James/Pennington | Not Started
 ---
 
 # Beta - 25 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
-Difficulty Levels | Required | James/Pennington |
-About Screen | Required | Swain |
-Sound Effects | Required | Pennington |
-Music | Optional | Pennington | 
-Advanced Animations | Optional | James/Pennington | 
-Cheat Mode | Required | James/Pennington | 
+Difficulty Levels | Required | James/Pennington | Not Started
+About Screen | Required | Swain | In Progress
+Sound Effects | Required | Pennington | In Progress
+Music | Optional | Pennington | Not Started
+Advanced Animations | Optional | James/Pennington | Not Started
+Cheat Mode | Required | James/Pennington | Not Started
 
 ---
 
 # Release Candidate - 29 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
-Power-ups and/or Pick-ups| Optional |  |
-Variety of Enemy Tanks | Optional | | 
-Player Tank Customization | Optional | | 
+Power-ups and/or Pick-ups| Optional | Pennington/James |Not Started
+Variety of Enemy Tanks | Optional | Pennington/James | Not Started
+Player Tank Customization | Optional | Pennington/Swain | Not Started
 
 ---
 
