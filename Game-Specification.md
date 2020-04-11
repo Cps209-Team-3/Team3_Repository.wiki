@@ -14,7 +14,11 @@ Enemy tanks will travel throughout the arena based on the state they are in. The
 
 Walls will be used to design the arena layout for each level. They will be placed in specific locations determined by which level the Player is currently playing in.
 
+
+
 Bullets are the things that destroy the tanks. When a bullet comes in contact with a tank, that tank is destroyed.
+
+
 
 ### Art Design
 
@@ -22,7 +26,7 @@ Bullets are the things that destroy the tanks. When a bullet comes in contact wi
 
 ### Story
 
-
+You wake up in a dark, small room with no memory of how you got there. You look up, and there is a small sliver of light peaking from a crack in the short ceiling. Standing up, you place your hand next to the crack and push upwards. The trap door above you opens and bright lights flood the room. Your eyes take time to adjust. Simultaneously, deafening cheers from all directions seem to attack your head. Once you can see clearly, you look around and see you are in a massive arena. Surrounding you are stands filled with thousands of spectators. Over loud speakers you hear a voice yelling "ARE YOU READY TO RUMBLE?!" You look down and see that you are in a military tank! Suddenly, more tanks come out of nowhere and start driving towards you. With their guns aimed at your tank, you frantically scramble back inside and decide you are going to have to figure out how drive and fight with a tank.
 
 ### Game Play
 
