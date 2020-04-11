@@ -1,6 +1,6 @@
 # Tank Attack Arena Game Specification
 
-### Tanks and Walls
+### Objects
 
 The Player has control of a single tank in the arena. This tank can move about the arena and fire its cannon at the enemy tanks. Unfortunately, the Player tank can only be shot one time before being destroyed.
 
@@ -13,6 +13,8 @@ Enemy tanks will travel throughout the arena based on the state they are in. The
 ![Enemy Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/bluetankv1wider.gif)
 
 Walls will be used to design the arena layout for each level. They will be placed in specific locations determined by which level the Player is currently playing in.
+
+Bullets are the things that destroy the tanks. When a bullet comes in contact with a tank, that tank is destroyed.
 
 ### Art Design
 
