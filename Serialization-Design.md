@@ -3,8 +3,9 @@ Each line of the file will contain a GameObject, but the first line will definit
 
 ---
 
-* World,Difficulty,Score,CurrentWave,
+* World,Width,Height,Difficulty,Score,CurrentWave,Floor,
 * Wall,Image,Position,Direction,Height,Width,
-* Tank,Image,Position,Direction,Height,Width,Health,Speed,
+* PlayerTank,Image,Position,Direction,Height,Width,Health,Speed,TurretDirection,
+* EnemyTank,Image,Position,Direction,Height,Width,Health,Speed,TurretDirection,State
 * Bullet,Image,Position,Direction,Height,Width,Speed,DamageAmount,Type,
 
