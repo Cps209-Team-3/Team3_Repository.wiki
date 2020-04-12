@@ -94,6 +94,9 @@ This game will function on a Windows platform.
 ### Sound Effects to be Included
 
 [Firing and Reloading sounds](https://gamesounds.xyz/?dir=Sonniss.com%20-%20GDC%202016%20-%20Game%20Audio%20Bundle/SoundMorph%20-%20Future%20Weapons%202)
+
 [More Firing and Reloading](https://gamesounds.xyz/?dir=Sonniss.com%20-%20GDC%202018%20-%20Game%20Audio%20Bundle/SoundMorph%20-%20FUTURE%20WEAPONS%203)
+
 [Ambience Wind background (second selection shown in link)](https://gamesounds.xyz/?dir=Sonniss.com%20-%20Game%20Audio%20Monthly%20-%206/Bluezone%20-%20%20Abandoned%20Labs%20Dark%20Cinematic%20Samples)
+
 Credit: [GameSounds.xyz](https://gamesounds.xyz/)
