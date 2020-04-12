@@ -16,7 +16,7 @@ Walls will be used to design the arena layout for each level. They will be place
 
 ![Wall](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/wall.png)
 
-Bullets are the things that destroy the tanks. When a bullet comes in contact with a tank, that tank is destroyed.
+Bullets are the things that destroy the tanks. When a bullet is fired from a tank and comes in contact with another tank, the receiving tank is destroyed.
 
 ![Projectile](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/projectile.png)
 
@@ -51,6 +51,10 @@ There will be three difficulties to choose from after selecting "New Game" on th
 ### Level Design
 
 The separate level designs are determined by what difficulty is chosen before the game starts. For easy, there will be a simple layout of barriers in the arena that is easily navigable. Medium brings a more complicated and restrictive layout, and Hard will challenge the Player's navigational skills. Enemy tanks will spawn in different locations in each level, as well.
+
+This will be the starting background for each level:
+
+![Map](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/map.png)
 
 ### Scoring
 
