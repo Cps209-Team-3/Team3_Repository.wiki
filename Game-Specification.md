@@ -14,11 +14,11 @@ Enemy tanks will travel throughout the arena based on the state they are in. The
 
 Walls will be used to design the arena layout for each level. They will be placed in specific locations determined by which level the Player is currently playing in.
 
-
+![Wall](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/wall.png)
 
 Bullets are the things that destroy the tanks. When a bullet comes in contact with a tank, that tank is destroyed.
 
-
+![Projectile](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/projectile.png)
 
 ### Art Design
 
