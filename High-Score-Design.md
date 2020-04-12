@@ -13,4 +13,8 @@
 
 High score screen
 
+![High Score Screen](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/HighScoreScreenSketch.png)
+
 Screen to prompt user for name at the end of the game
+
+![Ask For Name Screen](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/AskForNameSketch.png)
