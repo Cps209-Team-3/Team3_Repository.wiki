@@ -26,7 +26,7 @@ This game will run on Windows 10 and will have a GUI interface designed with Jav
 
 ## Sketch
 
-![Tank Game Image](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/GameSketch.png)
+![Tank Game Image](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Sketches/GameSketch.png)
 
 ## Features
 

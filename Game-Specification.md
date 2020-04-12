@@ -6,11 +6,11 @@ The Player has control of a single tank in the arena. This tank can move about t
 
 Player tank behavior explained in detail in Game Controls section.
 
-![Player Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/greentankv1wider.gif)
+![Player Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/greentankv1wider.gif)
 
 Enemy tanks will travel throughout the arena based on the state they are in. They have three states: Charge, Flee, and Pause. The enemies will be firing at the Player tank in all states. In Charge, the enemies will move towards the Player tank. In Flee, the enemies will move away from the Player tank. In Pause, they will not move but still fire at the Player tank. The movement restriction for the enemy tanks is the same as the Player tank's motion controls, found in the Game Controls section.
 
-![Enemy Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/bluetankv1wider.gif)
+![Enemy Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/bluetankv1wider.gif)
 
 Walls will be used to design the arena layout for each level. They will be placed in specific locations determined by which level the Player is currently playing in.
 
@@ -42,7 +42,7 @@ The player will control their tank using the WASD keys and their mouse. WASD wil
 * D: Rotate right (clockwise)
 * Mouse: Cannon aims towards where the cursor is positioned on the game screen
 * Right-Click: Cannon fires a bullet towards the postition of the cursor at the time it was clicked
-* Firing animation: ![Cannon Firing](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/cannonfiresprites.gif)
+* Firing animation: ![Cannon Firing](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/cannonfiresprites.gif)
 
 ### Difficulty
 
