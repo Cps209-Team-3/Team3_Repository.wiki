@@ -19,6 +19,7 @@ Walls will be used to design the arena layout for each level. They will be place
 Bullets are the things that destroy the tanks. When a bullet is fired from a tank and comes in contact with another tank, the receiving tank is destroyed.
 
 ![Projectile](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/projectile.png)
+
 ![Explosion](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/explosion.gif)
 
 ### Story
