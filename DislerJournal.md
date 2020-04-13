@@ -13,8 +13,9 @@ Date | Items Accomplished | Time Spent (hours)
 4/7/2020 | Wrote Serialization, Deserialization, Load, and Save methods | 1.5
 4/8/2020 | Short meeting with Austin and Andrew over model design diagram | 0.25
 4/10/2020 | Design meeting | 0.75
+4/7/2020 | Finished Serialization, Deserialization, Load, and Save methods. I also finished the Road Map and the Serialization Design Wiki pages. | 1.5
 
-Overall Time Spent | 6.5 Hours
+Overall Time Spent | 8 Hours
 -----|----
 
 
