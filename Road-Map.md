@@ -6,9 +6,15 @@ Help Screen | Required | Swain | In Progress
 High Score Screen | Required | Swain | In Progress
 Scoring | Required | Swain | In Progress
 Game Save/Load | Required | Disler | In Progress
+<<<<<<< HEAD
 Basic Game Logic | Required | James/Pennington | In Progress
 Basic Game Play | Required | James/Pennington | In Progress
-Basic Animations | Required | James/Pennington | Not Started
+Basic Animations | Optional | James/Pennington | Not Started
+=======
+Basic Game Logic | Required  | James/Pennington | In Progress
+Basic Game Play | Required | James/Pennington | In Progress
+Basic Animations | Optional | James/Pennington | Not Started
+>>>>>>> 084c0ec8efa916108a6b907b086a1f2ef998fbcd
 ---
 
 # Beta - 25 April 2020

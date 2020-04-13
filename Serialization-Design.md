@@ -1,18 +1,20 @@
 # Serialization Design
-The file that contains all the information will be called GameBackup.txt.  
-Each line of the file will contain a GameObject, but the first line will definitely be information for the world. After that, the objects will be serialized in order of their original creation. Below is what will be in each position after the GameObject has been serialized.
+The file that contains all the information will be called GameBackup.txt (but for tests used GameLoad.txt and GameSave.txt).
+Each line of the file will contain the information for exactly one GameObject. The first line of the file will contain the information for the world and will be structured as seen below, with the values of each World variable in the position allotted. Each line following that will contain a GameObject. Each GameObject will be different and will follow the order of their creation into the World. Below is what will be in each position of each GameObject line. The first position will contain the name of the object, followed by all of the information from its variables.
 
 ---
 
-* World,Width,Height,Difficulty,Score,CurrentWave,Floor,
-* Wall,Image,Position,Direction,Height,Width,
-* PlayerTank,Image,Position,Direction,Height,Width,Health,Speed,TurretDirection,
-* EnemyTank,Image,Position,Direction,Height,Width,Health,Speed,TurretDirection,State
-* Bullet,Image,Position,Direction,Height,Width,Speed,DamageAmount,Type,
+* World,Width,Height,Difficulty,Score,CurrentWave,FloorLocation,
+* Wall,ImageLocation,PositionX,PositionY,Direction,Height,Width,
+* PlayerTank,ImageLocation,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection,
+* EnemyTank,ImageLocation,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection,State
+* Bullet,ImageLocation,PositionX,PositionY,Direction,Height,Width,Speed,DamageAmount,Type,
 
 ---
 
 [World Class](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/src/main/java/model/World.java)  
 [Unit Tests](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/src/test/java/model/WorldTest.java)
+[GameSave File](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/GameSave.txt)
+[GameLoad File](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/GameLoad.txt)
 
 Christopher David Disler 11 April 2020

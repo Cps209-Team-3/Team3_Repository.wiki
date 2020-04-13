@@ -2,6 +2,9 @@
 
 ## Disler's Journal
 
+Overall Time Spent | 9.5 Hours
+-----|----
+
 Date | Items Accomplished | Time Spent (hours)
 -----|--------------------|-------------------
 3/31/2020 | First part-team meeting with Andrew and Brandon to discuss what we are building. We decided on a tank game. Brandon will write the proposition and I created the group GitHub account. | 0.5
@@ -13,9 +16,9 @@ Date | Items Accomplished | Time Spent (hours)
 4/7/2020 | Wrote Serialization, Deserialization, Load, and Save methods | 1.5
 4/8/2020 | Short meeting with Austin and Andrew over model design diagram | 0.25
 4/10/2020 | Design meeting | 0.75
-4/7/2020 | Finished Serialization, Deserialization, Load, and Save methods. I also finished the Road Map and the Serialization Design Wiki pages. | 1.5
+4/12/2020 | Finished Serialization, Deserialization, Load, and Save methods. I also finished the Road Map and the Serialization Design Wiki pages. | 1.5
+4/13/2020 | Design Phase Meeting with Dr. Schaub. | 0.5
+4/13/2020 | Implemented changes suggested by Dr. Schaub, including making the Serialization Design paper more comprehensible and making the Save/Load Tests more comprehensive | 1
 
-Overall Time Spent | 8 Hours
------|----
 
 
