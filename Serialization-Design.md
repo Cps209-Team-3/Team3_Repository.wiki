@@ -5,7 +5,7 @@ The first line will contain the information for the world and will be structured
 ---
 
 * World,Width,Height,Difficulty,Score,CurrentWave,FloorLocation,
-* Wall,Image,PositionX,PositionY,Direction,Height,Width,
+* Wall,ImageLocation,PositionX,PositionY,Direction,Height,Width,
 * PlayerTank,ImageLocation,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection,
 * EnemyTank,ImageLocation,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection,State
 * Bullet,ImageLocation,PositionX,PositionY,Direction,Height,Width,Speed,DamageAmount,Type,
