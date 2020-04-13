@@ -22,10 +22,6 @@ Bullets are the things that destroy the tanks. When a bullet is fired from a tan
 
 ![Explosion](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/explosion.gif)
 
-### Story
-
-You wake up in a dark, small room with no memory of how you got there. You look up, and there is a small sliver of light peaking from a crack in the short ceiling. Standing up, you place your hand next to the crack and push upwards. The trap door above you opens and bright lights flood the room. Your eyes take time to adjust. Simultaneously, deafening cheers from all directions seem to attack your head. Once you can see clearly, you look around and see you are in a massive arena. Surrounding you are stands filled with thousands of spectators. Over loud speakers you hear a voice yelling "ARE YOU READY TO RUMBLE?!" You look down and see that you are in a military tank! Suddenly, more tanks come out of nowhere and start driving towards you. With their guns aimed at your tank, you frantically scramble back inside and decide you are going to have to figure out how drive and fight with a tank. There is no escape. Only the battle.
-
 ### Game Play
 
 In Tank Attack Arena, the player has control of a tank with a functional rotating cannon. The objective is to survive as many waves of enemy tanks as possible. The waves won't stop until your tank is destroyed. You earn points by defeating enemies and completing a wave. In order to defeat the enemy tanks, you need to maneuver the arena, aim your cannon at them, and fire. If your bullet comes in contact with an enemy, the enemy will be destroyed. The game ends once the player's tank has been destroyed, which only takes one hit from the enemy.
