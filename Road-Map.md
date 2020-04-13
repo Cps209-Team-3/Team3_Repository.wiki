@@ -3,10 +3,11 @@ Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
 Title Screen | Required | Swain | In Progress
 Help Screen | Required | Swain | In Progress
+High Score Screen | Required | Swain | In Progress
 Scoring | Required | Swain | In Progress
 Game Save/Load | Required | Disler | In Progress
-Basic Game Logic | Optional | James/Pennington | In Progress
-Basic Game Play | Optional | James/Pennington | In Progress
+Basic Game Logic | Required  | James/Pennington | In Progress
+Basic Game Play | Required | James/Pennington | In Progress
 Basic Animations | Optional | James/Pennington | Not Started
 ---
 
