@@ -1,6 +1,6 @@
 # Serialization Design
 The file that contains all the information will be called GameBackup.txt.  
-Each line of the file will contain a GameObject, but the first line will definitely be information for the world. After that, the objects will be serialized in order of their original creation. Below is what will be in each position after the GameObject has been serialized.
+The first line will contain the information for the world and will be structured as seen below, with the values of each variable in the position allotted. Each line following that will contain a GameObject. The order will correspond with the order of the GameObjects list in the World class. Below is what will be in each position of each GameObject, the first position will contain the name of the object, followed by all of the information from its variables.
 
 ---
 
