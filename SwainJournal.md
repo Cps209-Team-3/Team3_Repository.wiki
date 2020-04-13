@@ -13,3 +13,4 @@
 |4/10/20|Wrote draft of Game Specification; formatted High Score Design; added method definitions to HighScores Class to save/load list of high scores|3 hours 22 minutes|10 hours 14 minutes|
 |4/11/20|Added Story to Game Specification; Drew and added Sketches for the High Score Screen and the Screen to ask for the User's name to High Score Design|1 hour 10 minutes|11 hours 25 minutes|
 |4/11/20|Finished Game Specification; other edits to wiki|1 hour 15 minutes|12 hours 40 minutes|
+|4/13/20|Meeting with Dr Schaub over Game Design and team post-meeting|25 minutes|13 hours 5 minutes|
