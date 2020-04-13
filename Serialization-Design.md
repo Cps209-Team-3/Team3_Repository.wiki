@@ -1,6 +1,6 @@
 # Serialization Design
-The file that contains all the information will be called GameBackup.txt.  
-The first line will contain the information for the world and will be structured as seen below, with the values of each variable in the position allotted. Each line following that will contain a GameObject. The order will correspond with the order of the GameObjects list in the World class. Below is what will be in each position of each GameObject, the first position will contain the name of the object, followed by all of the information from its variables.
+The file that contains all the information will be called GameBackup.txt (but for tests used GameLoad.txt and GameSave.txt).
+Each line of the file will contain the information for exactly one GameObject. The first line of the file will contain the information for the world and will be structured as seen below, with the values of each World variable in the position allotted. Each line following that will contain a GameObject. Each GameObject will be different and will follow the order of their creation into the World. Below is what will be in each position of each GameObject line. The first position will contain the name of the object, followed by all of the information from its variables.
 
 ---
 
@@ -14,5 +14,7 @@ The first line will contain the information for the world and will be structured
 
 [World Class](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/src/main/java/model/World.java)  
 [Unit Tests](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/src/test/java/model/WorldTest.java)
+[GameSave File](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/GameSave.txt)
+[GameLoad File](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/GameLoad.txt)
 
 Christopher David Disler 11 April 2020
