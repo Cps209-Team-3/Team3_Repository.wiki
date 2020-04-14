@@ -10,3 +10,4 @@
 | 10/4/2020 | Completed Classes | 0.25 | 5.3 |
 | 11/4/2020 | Design Meeting | 0.5 | 5.8 |
 | 11/4/2020 | Minor Serialization functionality added. Collision handling estimated to be 40% complete | 1 | 6.8 |
+| 12/4/2020 | Collision Handling near completion. Added small unit testing | 1 | 7.8 |
