@@ -14,3 +14,4 @@
 | 14/4/2020 | Added Initialization functions, as well as other small improvements & implementations | 2 | 9.8 |
 | 15/4/2020 | GameWindow file Started, 50% complete. other minor tweaks. | 0.75 | 10.55 |
 | 15/4/2020 | Continued adding world functionality. Added initialization for an enemy with random parameters. | 0.85 | 11.40 |
+| 16/4/2020 | Continued adding functionality. Added gameObjects folder for better organization. | 1.2 | 12.6 |
