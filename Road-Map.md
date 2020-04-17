@@ -2,7 +2,7 @@
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
 Title Screen | Required | Swain | In Progress
-Game Screen | Required | Swain | In Progress
+Game Screen | Required | Swain/James/Pennington | In Progress
 Help Screen | Required | Swain | In Progress
 High Score Screen | Required | Swain | In Progress
 Scoring | Required | Swain | In Progress
