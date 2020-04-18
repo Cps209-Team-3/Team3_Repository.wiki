@@ -6,10 +6,10 @@ Welcome to the Team3_Repository wiki!
 
 ## Journals
 
-* [DislerJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/DislerJournal)
-* [JamesJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/JamesJournal)
-* [PenningtonJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/PenningtonJournal)
-* [SwainJournal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/SwainJournal)
+* [Disler Journal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/DislerJournal)
+* [James Journal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/JamesJournal)
+* [Pennington Journal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/PenningtonJournal)
+* [Swain Journal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/SwainJournal)
 
 ## Design
 
