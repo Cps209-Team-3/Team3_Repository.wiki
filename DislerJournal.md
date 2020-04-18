@@ -2,7 +2,7 @@
 
 ## Disler's Journal
 
-Overall Time Spent | 12 Hours
+Overall Time Spent | 14 Hours
 -----|----
 
 Date | Items Accomplished | Time Spent (hours)
@@ -20,6 +20,8 @@ Date | Items Accomplished | Time Spent (hours)
 4/13/2020 | Design Phase Meeting with Dr. Schaub. | 0.5
 4/13/2020 | Implemented changes suggested by Dr. Schaub, including making the Serialization Design paper more comprehensible and making the Save/Load Tests more comprehensive | 1
 4/16/2020 | Wrote Serialize/Deserialize for all GameObjects. Tested Serialize, success. | 2.5
+4/18/2020 | Updated Serialize/Deserialize for all GameObjects. | 0.5
+4/18/2020 | Pre-Alpha Meeting with Andrew & Austin | 1.5
 
 
 
