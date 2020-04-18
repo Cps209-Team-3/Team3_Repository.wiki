@@ -6,7 +6,7 @@ Game Screen | Required | Swain/James/Pennington | In Progress
 Help Screen | Required | Swain | In Progress
 High Score Screen | Required | Swain | In Progress
 Scoring | Required | Swain | In Progress
-Game Save/Load | Required | Disler | In Progress
+Game Save/Load | Required | Disler | Completed
 Basic Game Logic | Required  | James/Pennington | In Progress
 Basic Game Play | Required | James/Pennington | In Progress
 Basic Animations | Optional | James/Pennington | Not Started
