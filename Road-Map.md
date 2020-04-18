@@ -7,9 +7,9 @@ Help Screen | Required | Swain | In Progress
 High Score Screen | Required | Swain | In Progress
 Scoring | Required | Swain | In Progress
 Game Save/Load | Required | Disler | Completed
-Basic Game Logic | Required  | James/Pennington | In Progress
+Basic Game Logic | Required  | James/Pennington | Completed
 Basic Game Play | Required | James/Pennington | In Progress
-Basic Animations | Optional | James/Pennington | Not Started
+Basic Animations | Optional | James/Pennington | In Progress
 ---
 
 # Beta - 25 April 2020
