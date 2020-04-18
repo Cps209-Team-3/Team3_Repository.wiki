@@ -2,8 +2,10 @@
 
 ## Disler's Journal
 
-Overall Time Spent | 14 Hours
+Time Remaining | 46 Hours
 -----|----
+Overall Time Spent | 14 Hours
+
 
 Date | Items Accomplished | Time Spent (hours)
 -----|--------------------|-------------------
