@@ -17,3 +17,4 @@
 | 16/4/2020 | Continued adding functionality. Added gameObjects folder for better organization. | 1.2 | 12.6 |
 | 18/4/2020 | Finished unit tests | 0.7 | 12.1 |
 | 18/4/2020 | Team Meeting & bug fixing | 1.4 | 13.5 |
+| 18/4/2020 | Made enemy movement happen | 0.8 | 14.3 |
