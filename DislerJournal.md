@@ -2,9 +2,9 @@
 
 ## Disler's Journal
 
-Time Remaining | 46 Hours
+Time Remaining | 44.5 Hours
 -----|----
-Overall Time Spent | 14 Hours
+Overall Time Spent | 15.5 Hours
 
 
 Date | Items Accomplished | Time Spent (hours)
@@ -24,6 +24,6 @@ Date | Items Accomplished | Time Spent (hours)
 4/16/2020 | Wrote Serialize/Deserialize for all GameObjects. Tested Serialize, success. | 2.5
 4/18/2020 | Updated Serialize/Deserialize for all GameObjects. | 0.5
 4/18/2020 | Pre-Alpha Meeting with Andrew & Austin | 1.5
-
+4/18/2020 | Pre-Alpha Meeting with Andrew, Austin and Brandon | 1.5
 
 
