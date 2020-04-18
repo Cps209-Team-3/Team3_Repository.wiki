@@ -1,10 +1,10 @@
 # Alpha  - 18 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
-Title Screen | Required | Swain | In Progress
-Game Screen | Required | Swain/James/Pennington | In Progress
-Help Screen | Required | Swain | In Progress
-High Score Screen | Required | Swain | In Progress
+Title Screen | Required | Swain | Completed
+Game Screen | Required | Swain/James/Pennington | Completed
+Help Screen | Required | Swain | Completed
+High Score Screen | Required | Swain | Completed
 Scoring | Required | Swain | In Progress
 Game Save/Load | Required | Disler | Completed
 Basic Game Logic | Required  | James/Pennington | Completed
