@@ -4,11 +4,11 @@ Each line of the file will contain the information for exactly one GameObject. T
 
 ---
 
-* World,Width,Height,Difficulty,Score,CurrentWave,FloorLocation
-* Wall,ImageLocation,PositionX,PositionY,Direction,Height,Width
-* PlayerTank,ImageLocation,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection
-* EnemyTank,ImageLocation,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection,State
-* Bullet,ImageLocation,PositionX,PositionY,Direction,Height,Width,Speed,DamageAmount,Type
+* World,Width,Height,Difficulty,Score,CurrentWave,FloorName,CheatMode
+* Wall,ImageName,PositionX,PositionY,Direction,Height,Width
+* PlayerTank,ImageName,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection,ReloadTime,ReloadStatus
+* EnemyTank,ImageName,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection,State,ReloadTime,ReloadStatus
+* Bullet,ImageName,PositionX,PositionY,Direction,Height,Width,Speed,DamageAmount,Type
 
 ---
 
