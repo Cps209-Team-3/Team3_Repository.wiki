@@ -19,3 +19,4 @@
 | 18/4/2020 | Team Meeting & bug fixing | 1.4 | 13.5 |
 | 18/4/2020 | Made enemy movement happen | 0.8 | 14.3 |
 | 18/4/2020 | Collision Handling for tanks completed. Meeting with team for finalization | 4.5 | 19.8 |
+|19/4/2020 | Collision Handling fixed. Bullets & tanks now working. | 1.7 | 21.5 |
