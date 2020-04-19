@@ -8,7 +8,7 @@ High Score Screen | Required | Swain | Completed
 Scoring | Required | Swain | In Progress
 Game Save/Load | Required | Disler | Completed
 Basic Game Logic | Required  | James/Pennington | Completed
-Basic Game Play | Required | James/Pennington | In Progress
+Basic Game Play | Required | James/Pennington | Mostly Completed?## ### # 
 Basic Animations | Optional | James/Pennington | In Progress
 ---
 
