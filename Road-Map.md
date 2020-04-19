@@ -5,16 +5,17 @@ Title Screen | Required | Swain | Completed
 Game Screen | Required | Swain/James/Pennington | Completed
 Help Screen | Required | Swain | Completed
 High Score Screen | Required | Swain | Completed
-Scoring | Required | Swain | In Progress
 Game Save/Load | Required | Disler | Completed
 Basic Game Logic | Required  | James/Pennington | Completed
-Basic Game Play | Required | James/Pennington | Mostly Completed?
-Basic Animations | Optional | James/Pennington | In Progress
+
 ---
 
 # Beta - 25 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
+Scoring | Required | Swain | In Progress
+Basic Animations | Optional | James/Pennington | In Progress
+Basic Game Play | Required | James/Pennington | Mostly Completed?
 Difficulty Levels | Required | James/Pennington | Not Started
 About Screen | Required | Swain | In Progress
 Sound Effects | Required | Pennington | In Progress

@@ -18,3 +18,4 @@ Dates|Accomplished|Time Spent|Total Time Spent
 4/17/20|Refined HighScores class to save and load with corresponding tests; Started and completed much of Auxiliary screens and their functionalities|6 hours 5 minutes|19 hours 30 minutes
 4/18/20|Finished Menus for starting New Game, Help, and High Scores (no high scores to record yet); Collaboration over call|3 hours 12 minutes|22 hours 42 minutes
 4/18/20|Final team meeting for Alpha submission|1 hour|23 hours 42 minutes
+4/18/20|Edited Wiki and README|20 minutes|24 hours 2 minutes
