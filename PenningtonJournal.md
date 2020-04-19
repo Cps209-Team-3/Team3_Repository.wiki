@@ -1,6 +1,6 @@
-**Time Left:** 51 hours and 20 minutes
+**Time Left:** 43 hours and 39 minutes
 
-Current Runtime: 520 minutes/8 hours 40 minutes
+Current Runtime: 1041 minutes/17 hours 21 minutes
 
 
 |Dates|Accomplished|Time Spent|
@@ -15,3 +15,7 @@ Current Runtime: 520 minutes/8 hours 40 minutes
 |4/9/20|Creating Tank Sprites|60 Minutes|
 |4/10/20|Game Proposal Meeting|42 Minutes|
 |4/11/20|Create Background Sprite|120 Minutes| 
+|4/13/20|Read Code for Familiarization|20 Minutes| 
+|4/17/20|Attempted to Fix Loop Bug + Attempted to Implement Keyboard Input|173 Minutes| 
+|4/18/20|Implemented Keyboard and Mouse Input, Implemented Background + Fixed Background Lag Bug, Implemented Borders, Partially Fixed Tank Movement Issues|308 Minutes| 
+|4/18/20|Recorded and uploaded video, updated readme with new issues, and fixed inconsistencies in readme|20 Minutes|

@@ -18,7 +18,7 @@ Basic Animations | Optional | James/Pennington | In Progress
 Basic Game Play | Required | James/Pennington | Mostly Completed?
 Difficulty Levels | Required | James/Pennington | Not Started
 About Screen | Required | Swain | In Progress
-Sound Effects | Required | Pennington | In Progress
+Sound Effects | Required | Pennington | Not Started
 Music | Optional | Pennington | Not Started
 Advanced Animations | Optional | James/Pennington | Not Started
 Cheat Mode | Required | James/Pennington | Not Started
