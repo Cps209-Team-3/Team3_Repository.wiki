@@ -8,7 +8,7 @@ High Score Screen | Required | Swain | Completed
 Scoring | Required | Swain | In Progress
 Game Save/Load | Required | Disler | Completed
 Basic Game Logic | Required  | James/Pennington | Completed
-Basic Game Play | Required | James/Pennington | Mostly Completed?
+Basic Game Play | Required | James/Pennington | Mostly Completed
 Basic Animations | Optional | James/Pennington | In Progress
 ---
 
@@ -17,7 +17,7 @@ Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
 Difficulty Levels | Required | James/Pennington | Not Started
 About Screen | Required | Swain | In Progress
-Sound Effects | Required | Pennington | In Progress
+Sound Effects | Required | Pennington | Not Started
 Music | Optional | Pennington | Not Started
 Advanced Animations | Optional | James/Pennington | Not Started
 Cheat Mode | Required | James/Pennington | Not Started
