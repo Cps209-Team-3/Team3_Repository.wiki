@@ -15,7 +15,7 @@ Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
 Scoring | Required | Swain | In Progress
 Basic Animations | Optional | Pennington | In Progress
-Basic Game Play | Required | James/Pennington | Mostly Completed?
+Basic Game Play | Required | James/Pennington | Completed
 Difficulty Levels | Required | James/Pennington | Not Started
 About Screen | Required | Swain | In Progress
 Sound Effects | Required | Pennington | Not Started
