@@ -14,21 +14,23 @@ Basic Game Logic | Required  | James/Pennington | Completed
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
 Scoring | Required | Swain | In Progress
-Basic Animations | Optional | James/Pennington | In Progress
+Basic Animations | Optional | Pennington | In Progress
 Basic Game Play | Required | James/Pennington | Mostly Completed?
 Difficulty Levels | Required | James/Pennington | Not Started
 About Screen | Required | Swain | In Progress
 Sound Effects | Required | Pennington | Not Started
 Music | Optional | Pennington | Not Started
-Advanced Animations | Optional | James/Pennington | Not Started
-Cheat Mode | Required | James/Pennington | Not Started
+Advanced Animations | Optional | Pennington | Not Started
+Cheat Mode | Required | James | Not Started
+Custom Cursor | Optional | Disler | Not Started
+Pause Menu | Optional | Disler | Not Started
 
 ---
 
 # Release Candidate - 29 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
-Power-ups and/or Pick-ups| Optional | Pennington/James |Not Started
+Power-ups and/or Pick-ups| Optional | Disler |Not Started
 Variety of Enemy Tanks | Optional | Pennington/James | Not Started
 Player Tank Customization | Optional | Pennington/Swain | Not Started
 
