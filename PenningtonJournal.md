@@ -1,6 +1,6 @@
-**Time Left:** 43 hours and 39 minutes
+**Time Left:** 43 hours and 9 minutes
 
-Current Runtime: 1041 minutes/17 hours 21 minutes
+Current Runtime: 1071 minutes/17 hours 51 minutes
 
 
 |Dates|Accomplished|Time Spent|
@@ -19,3 +19,4 @@ Current Runtime: 1041 minutes/17 hours 21 minutes
 |4/17/20|Attempted to Fix Loop Bug + Attempted to Implement Keyboard Input|173 Minutes| 
 |4/18/20|Implemented Keyboard and Mouse Input, Implemented Background + Fixed Background Lag Bug, Implemented Borders, Partially Fixed Tank Movement Issues|308 Minutes| 
 |4/18/20|Recorded and uploaded video, updated readme with new issues, and fixed inconsistencies in readme|20 Minutes|
+|4/20/20|Meeting with Team | 30 Minutes
