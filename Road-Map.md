@@ -24,6 +24,7 @@ Advanced Animations | Optional | Pennington | Not Started
 Cheat Mode | Required | James | Not Started
 Custom Cursor | Optional | Disler | Not Started
 Pause Menu | Optional | Disler | Not Started
+GUI Save/Load | Optional | Disler | Completed
 
 ---
 
