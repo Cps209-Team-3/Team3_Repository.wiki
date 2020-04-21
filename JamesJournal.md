@@ -21,3 +21,4 @@
 | 18/4/2020 | Collision Handling for tanks completed. Meeting with team for finalization | 4.5 | 19.8 |
 | 19/4/2020 | Collision Handling fixed. Bullets & tanks now working. | 1.7 | 21.5 |
 | 20/4/2020 | Team Meeting, Roles for beta finalized | 0.5 | 22 |
+| 20/4/2020 | Attempted to make turrets appear, fixed minor issues | 1 | 23 |
