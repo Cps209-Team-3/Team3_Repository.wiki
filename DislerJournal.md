@@ -2,9 +2,9 @@
 
 ## Disler's Journal
 
-Time Remaining | 38 Hours
+Time Remaining | 35.5 Hours
 -----|----
-Overall Time Spent | 22 Hours
+Overall Time Spent | 24.5 Hours
 
 
 Date | Items Accomplished | Time Spent (hours)
@@ -28,5 +28,6 @@ Date | Items Accomplished | Time Spent (hours)
 4/18/2020 | Continued Pre-Alpha Meeting with Andrew, Austin and Brandon | 0.5
 4/19/2020 | Worked on GUI side of load/save and tried to add functionality | 5.5
 4/20/2020 | Beta Design Team-Meeting | 0.5
+4/22/2020 | Created a custom cursor image and implemented a pause menu, which includes Resume, Exit, and Save and Exit | 2.5
 
 
