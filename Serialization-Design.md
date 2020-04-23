@@ -9,7 +9,7 @@ Each line of the file will contain the information for exactly one GameObject. T
 * PlayerTank,ImageName,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection,ReloadTime,ReloadStatus
 * EnemyTank,ImageName,PositionX,PositionY,Direction,Height,Width,Health,Speed,TurretDirection,State,ReloadTime,ReloadStatus
 * Bullet,ImageName,PositionX,PositionY,Direction,Height,Width,Speed,DamageAmount,Type
-
+* Powerup,ImageName,PositionX,PositionY,Direction,Height,Width,PowerupType
 ---
 
 [World Class](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/src/main/java/model/World.java)  
