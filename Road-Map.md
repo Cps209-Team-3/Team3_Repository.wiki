@@ -22,8 +22,8 @@ Sound Effects | Required | Pennington | Not Started
 Music | Optional | Pennington | Not Started
 Advanced Animations | Optional | Pennington | Not Started
 Cheat Mode | Required | James | Not Started
-Custom Cursor | Optional | Disler | Not Started
-Pause Menu | Optional | Disler | Not Started
+Custom Cursor | Optional | Disler | Completed
+Pause Menu | Optional | Disler | Completed
 GUI Save/Load | Optional | Disler | Completed
 
 ---
