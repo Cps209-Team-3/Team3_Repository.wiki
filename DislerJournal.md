@@ -2,9 +2,9 @@
 
 ## Disler's Journal
 
-Time Remaining | 31 Hours
+Time Remaining | 29 Hours
 -----|----
-Overall Time Spent | 29 Hours
+Overall Time Spent | 31 Hours
 
 
 Date | Items Accomplished | Time Spent (hours)
@@ -31,3 +31,4 @@ Date | Items Accomplished | Time Spent (hours)
 4/22/2020 | Created a custom cursor image and implemented a pause menu, which includes Resume, Exit, and Save and Exit | 2.5
 4/23/2020 | Created three powerups and integrated them into the game | 3.5
 4/24/2020 | Fixed buggy powerup location on the Y-axis | 1
+4/24/2020 | Pre-Beta meeting | 2
