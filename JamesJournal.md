@@ -25,3 +25,4 @@
 | 21/4/2020 | Integrated Maps to refresh displayed images | 0.6 | 23.6 |
 | 22/4/2020 | Fixed Collision this time for realsies. Other small improvements | 1.4 | 25 |
 | 23/4/2020 | Enemy Movement & Targeting improved | 1 | 26 |
+| 24/4/2020 | Made Turrets Appear | 1.7 | 27.7 |
