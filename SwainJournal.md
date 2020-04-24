@@ -19,3 +19,4 @@ Dates|Accomplished|Time Spent|Total Time Spent
 4/18/20|Finished Menus for starting New Game, Help, and High Scores (no high scores to record yet); Collaboration over call|3 hours 12 minutes|22 hours 42 minutes
 4/18/20|Final team meeting for Alpha submission|1 hour|23 hours 42 minutes
 4/18/20|Edited Wiki and README|20 minutes|24 hours 2 minutes
+4/24/20|Team meeting/Collaboration on code|2 hours 2 minutes|26 hours 4 minutes
