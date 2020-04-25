@@ -1,6 +1,6 @@
-**Time Left:** 39 hours and 37 minutes
+**Time Left:** 38 hours and 38 minutes
 
-Current Runtime: 1223 minutes/20 hours 23 minutes
+Current Runtime: 1282 minutes/21 hours 22 minutes
 
 
 |Dates|Accomplished|Time Spent|
@@ -22,3 +22,4 @@ Current Runtime: 1223 minutes/20 hours 23 minutes
 |4/20/20|Meeting with Team | 30 Minutes
 |4/23/20|Created Mouse Cursor and Power-Up Sprites |60 minutes|
 |4/24/20|Meeting with Team & Fixed Tank Turret Location |92 minutes|
+|4/25/20|Partially Completed SFX, Ambient, and Music|59 minutes|
