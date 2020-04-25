@@ -27,3 +27,4 @@
 | 23/4/2020 | Enemy Movement & Targeting improved | 1 | 26 |
 | 24/4/2020 | Made Turrets Appear | 2.3 | 28.3 |
 | 25/4/2020 | Added walls | 1.5 | 29.8 |
+| 25/4/2020 | Difficulty Works now | 1.5 | 31.3 |
