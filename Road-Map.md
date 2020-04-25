@@ -22,16 +22,15 @@ Sound Effects | Required | Pennington | Nearly Completed
 Music | Optional | Pennington | Nearly Completed
 Advanced Animations | Optional | Pennington | Not Started
 Cheat Mode | Required | James | Near-completion |
-Custom Cursor | Optional | Disler | Mostly Completed
-Pause Menu | Optional | Disler | Mostly Completed
+Custom Cursor | Optional | Disler | Completed
+Pause Menu | Optional | Disler | Completed
 GUI Save/Load | Optional | Disler | Completed
-
+Power-ups and/or Pick-ups| Optional | Disler | Completed
 ---
 
 # Release Candidate - 29 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
-Power-ups and/or Pick-ups| Optional | Disler | Mostly Completed
 Variety of Enemy Tanks | Optional | Pennington/James | Not Started
 Player Tank Customization | Optional | Pennington/Swain | Not Started
 
