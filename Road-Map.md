@@ -18,8 +18,8 @@ Basic Animations | Optional | Pennington | In Progress
 Basic Game Play | Required | James/Pennington | Completed
 Difficulty Levels | Required | James/Pennington | Not Started
 About Screen | Required | Swain | In Progress
-Sound Effects | Required | Pennington | Not Started
-Music | Optional | Pennington | Not Started
+Sound Effects | Required | Pennington | Nearly Completed
+Music | Optional | Pennington | Nearly Completed
 Advanced Animations | Optional | Pennington | Not Started
 Cheat Mode | Required | James | Near-completion |
 Custom Cursor | Optional | Disler | Mostly Completed
