@@ -21,7 +21,7 @@ About Screen | Required | Swain | In Progress
 Sound Effects | Required | Pennington | Not Started
 Music | Optional | Pennington | Not Started
 Advanced Animations | Optional | Pennington | Not Started
-Cheat Mode | Required | James | Not Started
+Cheat Mode | Required | James | Near-completion |
 Custom Cursor | Optional | Disler | Mostly Completed
 Pause Menu | Optional | Disler | Mostly Completed
 GUI Save/Load | Optional | Disler | Completed
