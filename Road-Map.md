@@ -16,12 +16,12 @@ Feature | Feature Type | Developers Assigned | Development Status
 Scoring | Required | Swain | In Progress
 Basic Animations | Optional | Pennington | In Progress
 Basic Game Play | Required | James/Pennington | Completed
-Difficulty Levels | Required | James/Pennington | Not Started
+Difficulty Levels | Required | James/Pennington | Near-completion
 About Screen | Required | Swain | In Progress
 Sound Effects | Required | Pennington | Nearly Completed
 Music | Optional | Pennington | Nearly Completed
 Advanced Animations | Optional | Pennington | Not Started
-Cheat Mode | Required | James | Near-completion |
+Cheat Mode | Required | James | Near-completion 
 Custom Cursor | Optional | Disler | Completed
 Pause Menu | Optional | Disler | Completed
 GUI Save/Load | Optional | Disler | Completed
