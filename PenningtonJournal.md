@@ -1,4 +1,4 @@
-**Time Left:** 23 hours and 3 minutes
+**Time Left:** 33 hours and 3 minutes
 
 Current Runtime: 1557 minutes/26 hours 57 minutes
 
