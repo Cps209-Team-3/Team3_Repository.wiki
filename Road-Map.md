@@ -13,15 +13,15 @@ Basic Game Logic | Required  | James/Pennington | Completed
 # Beta - 25 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
-Scoring | Required | Swain | In Progress
-Basic Animations | Optional | Pennington | In Progress
+Scoring | Required | Swain | Completed
+Basic Animations | Optional | Pennington | Completed
 Basic Game Play | Required | James/Pennington | Completed
 Difficulty Levels | Required | James/Pennington | Near-completion
-About Screen | Required | Swain | In Progress
-Sound Effects | Required | Pennington | Nearly Completed
+About Screen | Required | Swain | Completed
+Sound Effects | Required | Pennington | Completed
 Music | Optional | Pennington | Nearly Completed
 Advanced Animations | Optional | Pennington | Not Started
-Cheat Mode | Required | James | Near-completion 
+Cheat Mode | Required | James | Completed
 Custom Cursor | Optional | Disler | Completed
 Pause Menu | Optional | Disler | Completed
 GUI Save/Load | Optional | Disler | Completed
