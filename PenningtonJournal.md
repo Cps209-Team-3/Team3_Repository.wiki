@@ -1,6 +1,6 @@
-**Time Left:** 38 hours and 38 minutes
+**Time Left:** 23 hours and 3 minutes
 
-Current Runtime: 1282 minutes/21 hours 22 minutes
+Current Runtime: 1557 minutes/26 hours 57 minutes
 
 
 |Dates|Accomplished|Time Spent|
@@ -23,3 +23,4 @@ Current Runtime: 1282 minutes/21 hours 22 minutes
 |4/23/20|Created Mouse Cursor and Power-Up Sprites |60 minutes|
 |4/24/20|Meeting with Team & Fixed Tank Turret Location |92 minutes|
 |4/25/20|Partially Completed SFX, Ambient, and Music|59 minutes|
+|4/25/20|Completed SFX, Ambient, Music, implemented multiple input movement (diagonal), Polished Movement (Still Needs More Polishing)|375 Minutes| 
