@@ -34,7 +34,6 @@ Feature | Feature Type | Developers Assigned | Development Status
 Advanced Animations | Optional | Pennington | Not Started
 Variety of Enemy Tanks | Optional | Pennington/James | Not Started
 Player Tank Customization | Optional | Pennington/Swain | Not Started
-Advanced Animations | Optional | Pennington | Not Started
 
 ---
 
