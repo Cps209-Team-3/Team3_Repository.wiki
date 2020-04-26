@@ -16,11 +16,9 @@ Feature | Feature Type | Developers Assigned | Development Status
 Scoring | Required | Swain | Completed
 Basic Animations | Optional | Pennington | Completed
 Basic Game Play | Required | James/Pennington | Completed
-Difficulty Levels | Required | James/Pennington | Near-completion
 About Screen | Required | Swain | Completed
 Sound Effects | Required | Pennington | Completed
 Music | Optional | Pennington | Nearly Completed
-Advanced Animations | Optional | Pennington | Not Started
 Cheat Mode | Required | James | Completed
 Custom Cursor | Optional | Disler | Completed
 Pause Menu | Optional | Disler | Completed
@@ -31,6 +29,8 @@ Power-ups and/or Pick-ups| Optional | Disler | Completed
 # Release Candidate - 29 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
+Difficulty Levels | Required | James/Pennington | Near-completion
+Advanced Animations | Optional | Pennington | Not Started
 Variety of Enemy Tanks | Optional | Pennington/James | Not Started
 Player Tank Customization | Optional | Pennington/Swain | Not Started
 
