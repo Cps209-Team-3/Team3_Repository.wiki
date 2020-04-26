@@ -5,7 +5,6 @@ Title Screen | Required | Swain | Completed
 Game Screen | Required | Swain/James/Pennington | Completed
 Help Screen | Required | Swain | Completed
 High Score Screen | Required | Swain | Completed
-Game Save/Load | Required | Disler | Completed
 Basic Game Logic | Required  | James/Pennington | Completed
 
 ---
@@ -34,7 +33,7 @@ Feature | Feature Type | Developers Assigned | Development Status
 Advanced Animations | Optional | Pennington | Not Started
 Variety of Enemy Tanks | Optional | Pennington/James | Not Started
 Player Tank Customization | Optional | Pennington/Swain | Not Started
-
+Game Save/Load | Required | Disler | Fixing Bugs
 ---
 
 ## Key Responsibilities
