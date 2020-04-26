@@ -16,11 +16,10 @@ Feature | Feature Type | Developers Assigned | Development Status
 Scoring | Required | Swain | Completed
 Basic Animations | Optional | Pennington | Completed
 Basic Game Play | Required | James/Pennington | Completed
-Difficulty Levels | Required | James/Pennington | Near-completion
+Difficulty Levels | Required | James/Pennington | Completed
 About Screen | Required | Swain | Completed
 Sound Effects | Required | Pennington | Completed
-Music | Optional | Pennington | Nearly Completed
-Advanced Animations | Optional | Pennington | Not Started
+Music | Optional | Pennington | Completed
 Cheat Mode | Required | James | Completed
 Custom Cursor | Optional | Disler | Completed
 Pause Menu | Optional | Disler | Completed
@@ -33,7 +32,7 @@ Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
 Variety of Enemy Tanks | Optional | Pennington/James | Not Started
 Player Tank Customization | Optional | Pennington/Swain | Not Started
-
+Advanced Animations | Optional | Pennington | Not Started
 ---
 
 ## Key Responsibilities
@@ -41,6 +40,6 @@ Developer | Key Responsibility
 ------------------|---------------
 Disler, David | Serialization
 James, Andrew | Game Play
-Pennington, Austin | Game Play
+Pennington, Austin | Game Play, Audio
 Swain, Brandon | Auxiliary Screens
 
