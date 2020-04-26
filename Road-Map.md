@@ -16,23 +16,25 @@ Feature | Feature Type | Developers Assigned | Development Status
 Scoring | Required | Swain | Completed
 Basic Animations | Optional | Pennington | Completed
 Basic Game Play | Required | James/Pennington | Completed
+Difficulty Levels | Required | James/Pennington | Completed
 About Screen | Required | Swain | Completed
 Sound Effects | Required | Pennington | Completed
-Music | Optional | Pennington | Nearly Completed
+Music | Optional | Pennington | Completed
 Cheat Mode | Required | James | Completed
 Custom Cursor | Optional | Disler | Completed
 Pause Menu | Optional | Disler | Completed
 GUI Save/Load | Optional | Disler | Completed
 Power-ups and/or Pick-ups| Optional | Disler | Completed
+
 ---
 
 # Release Candidate - 29 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
-Difficulty Levels | Required | James/Pennington | Near-completion
 Advanced Animations | Optional | Pennington | Not Started
 Variety of Enemy Tanks | Optional | Pennington/James | Not Started
 Player Tank Customization | Optional | Pennington/Swain | Not Started
+Advanced Animations | Optional | Pennington | Not Started
 
 ---
 
@@ -41,6 +43,6 @@ Developer | Key Responsibility
 ------------------|---------------
 Disler, David | Serialization
 James, Andrew | Game Play
-Pennington, Austin | Game Play
+Pennington, Austin | Game Play, Audio
 Swain, Brandon | Auxiliary Screens
 

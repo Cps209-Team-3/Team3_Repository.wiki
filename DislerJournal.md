@@ -2,9 +2,9 @@
 
 ## Disler's Journal
 
-Time Remaining | 27 Hours
+Time Remaining | 25 Hours
 -----|----
-Overall Time Spent | 33 Hours
+Overall Time Spent | 35 Hours
 
 
 Date | Items Accomplished | Time Spent (hours)
@@ -33,3 +33,4 @@ Date | Items Accomplished | Time Spent (hours)
 4/24/2020 | Fixed buggy powerup location on the Y-axis | 1
 4/24/2020 | Pre-Beta meeting | 2
 4/25/2020 | Maximized the Saved Game List | 2
+4/25/2020 | Team meeting, helped with implementing taking multiple inputs for moving | 2
