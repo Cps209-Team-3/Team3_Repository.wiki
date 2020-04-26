@@ -21,3 +21,4 @@ Dates|Accomplished|Time Spent|Total Time Spent
 4/18/20|Edited Wiki and README|20 minutes|24 hours 2 minutes
 4/24/20|Team meeting/Collaboration on code|2 hours 2 minutes|26 hours 4 minutes
 4/25/20|Added Endgame Screen, About screen, and refined MainWindow functionality; Completed scoring|4 hours 50 minutes|30 hours 54 minutes
+4/25/20|Various updates to Wiki and README|20 minutes|31 hours 14 minutes
