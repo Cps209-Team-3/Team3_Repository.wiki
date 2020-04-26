@@ -20,3 +20,4 @@ Dates|Accomplished|Time Spent|Total Time Spent
 4/18/20|Final team meeting for Alpha submission|1 hour|23 hours 42 minutes
 4/18/20|Edited Wiki and README|20 minutes|24 hours 2 minutes
 4/24/20|Team meeting/Collaboration on code|2 hours 2 minutes|26 hours 4 minutes
+4/25/20|Added Endgame Screen, About screen, and refined MainWindow functionality|4 hours 50 minutes|30 hours 54 minutes
