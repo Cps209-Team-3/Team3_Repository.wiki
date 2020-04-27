@@ -23,3 +23,4 @@ Dates|Accomplished|Time Spent|Total Time Spent
 4/25/20|Added Endgame Screen, About screen, and refined MainWindow functionality; Completed scoring|4 hours 50 minutes|30 hours 54 minutes
 4/25/20|Various updates to Wiki and README|20 minutes|31 hours 14 minutes
 4/27/20|Fixed Menus bugs|10 minutes|31 hours 24 minutes
+4/27/20|Implemented auto-closing and reopening of MainWindow|30 minutes|31 hours 54 minutes
