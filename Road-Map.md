@@ -32,7 +32,7 @@ Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
 Advanced Animations | Optional | Pennington | Not Started
 Variety of Enemy Tanks | Optional | Pennington/James | Completed
-Game Save/Load | Required | Disler | Fixing Bugs
+Game Save/Load | Required | Disler | Completed
 ---
 
 ## Key Responsibilities

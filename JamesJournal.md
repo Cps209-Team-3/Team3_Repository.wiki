@@ -30,3 +30,4 @@
 | 25/4/2020 | Difficulty Works now | 1.5 | 31.3 |
 | 27/4/2020 | Fixed input stickyness. Fixed enemies spawn locations. Enemies fire at different times | 0.7 | 32 |
 | 27/4/2020 | Improved collisions | 2 | 34 |
+| 28/4/2020 | Added Enemy varieties. Fixed health powerup. Added health indicators. Fixed input crashes. | 3.5 | 37.5 |

@@ -2,9 +2,9 @@
 
 ## Disler's Journal
 
-Time Remaining | 24 Hours
+Time Remaining | 19 Hours
 -----|----
-Overall Time Spent | 36 Hours
+Overall Time Spent | 41 Hours
 
 
 Date | Items Accomplished | Time Spent (hours)
@@ -35,3 +35,6 @@ Date | Items Accomplished | Time Spent (hours)
 4/25/2020 | Maximized the Saved Game List | 2
 4/25/2020 | Team meeting, helped with implementing taking multiple inputs for moving | 2
 4/26/2020 | Fixed minor bugs from Beta Release| 1
+4/28/2020 | Fixed Save/Load because I actually never called the method load() | 2.5
+4/28/2020 | Pre-Release team meeting | 1
+4/28/2020 | Wrote up my Personal Report | 1.5
