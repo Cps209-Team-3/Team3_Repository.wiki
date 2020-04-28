@@ -31,8 +31,7 @@ Power-ups and/or Pick-ups| Optional | Disler | Completed
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
 Advanced Animations | Optional | Pennington | Not Started
-Variety of Enemy Tanks | Optional | Pennington/James | Not Started
-Player Tank Customization | Optional | Pennington/Swain | Not Started
+Variety of Enemy Tanks | Optional | Pennington/James | Completed
 Game Save/Load | Required | Disler | Fixing Bugs
 ---
 
