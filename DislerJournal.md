@@ -4,7 +4,7 @@
 
 Time Remaining | 14 Hours
 -----|----
-Overall Time Spent | 45 Hours
+Overall Time Spent | 46 Hours
 
 
 Date | Items Accomplished | Time Spent (hours)
@@ -40,4 +40,4 @@ Date | Items Accomplished | Time Spent (hours)
 4/28/2020 | Wrote up my Personal Report | 1.5
 4/28/2020 | Fixed error in pause menu caused by someone yesterday | 1
 4/28/2020 | Added comments to all of my code | 1.5
-4/28/2020 | Team Meeting | 1.5
+4/28/2020 | Team Meeting | 2
