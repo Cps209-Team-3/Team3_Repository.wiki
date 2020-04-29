@@ -1,7 +1,6 @@
-**Time Left:** 29 hours and 40 minutes
+**Time Left:** 26 hours and 5 minutes
 
-Current Runtime: 1880 minutes/31 hours 20 minutes
-
+Current Runtime: 2035 minutes/33 hours 55 minutes
 
 |Dates|Accomplished|Time Spent|
 |---|---|---|
@@ -25,3 +24,4 @@ Current Runtime: 1880 minutes/31 hours 20 minutes
 |4/25/20|Partially Completed SFX, Ambient, and Music|59 minutes|
 |4/25/20|Completed SFX, Ambient, Music, implemented multiple input movement (diagonal), Polished Movement (Still Needs More Polishing)|375 Minutes| 
 |4/28/20|Added Additional SFX, Completed Animation, Made New Tank/Drone Sprites|323 Minutes| 
+|4/29/20|Added comments, fixed audio bug, recorded last video|155 Minutes| 
