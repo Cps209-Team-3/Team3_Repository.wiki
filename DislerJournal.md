@@ -2,9 +2,9 @@
 
 ## Disler's Journal
 
-Time Remaining | 19 Hours
+Time Remaining | 14 Hours
 -----|----
-Overall Time Spent | 41 Hours
+Overall Time Spent | 45 Hours
 
 
 Date | Items Accomplished | Time Spent (hours)
@@ -38,3 +38,6 @@ Date | Items Accomplished | Time Spent (hours)
 4/28/2020 | Fixed Save/Load because I actually never called the method load() | 2.5
 4/28/2020 | Pre-Release team meeting | 1
 4/28/2020 | Wrote up my Personal Report | 1.5
+4/28/2020 | Fixed error in pause menu caused by someone yesterday | 1
+4/28/2020 | Added comments to all of my code | 1.5
+4/28/2020 | Team Meeting | 1.5
