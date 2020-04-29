@@ -24,3 +24,4 @@ Dates|Accomplished|Time Spent|Total Time Spent
 4/25/20|Various updates to Wiki and README|20 minutes|31 hours 14 minutes
 4/27/20|Fixed Menus bugs|10 minutes|31 hours 24 minutes
 4/27/20|Implemented auto-closing and reopening of MainWindow|30 minutes|31 hours 54 minutes
+4/28/20|Redesigned High Scores screen; team meeting - collaboration for final submission|4 hours 5 minutes|35 hours 59 minutes
