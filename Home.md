@@ -1,5 +1,7 @@
 Welcome to the Team3_Repository wiki!
 
+![Title Screen Screenshot](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/TitleScreenShot.png)
+
 ## Game
 
 * [Project Proposal](https://github.com/Cps209-Team-3/Team3_Repository/wiki/Project-Proposal)

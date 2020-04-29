@@ -27,3 +27,4 @@ Dates|Accomplished|Time Spent|Total Time Spent
 4/28/20|Redesigned High Scores screen; team meeting - collaboration for final submission|4 hours 5 minutes|35 hours 59 minutes
 4/28/20|Fixed High Score duplicating bug|1 hour 30 minutes|37 hours 29 minutes
 4/29/20|Adjusted High Score screens formats|15 minutes|37 hours 44 minutes
+4/29/20|Final team meeting to fix bugs before final release|2 hours 52 minutes|40 hours 36 minutes
