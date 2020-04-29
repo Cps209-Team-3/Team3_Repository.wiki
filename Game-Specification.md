@@ -8,9 +8,11 @@ Player tank behavior explained in detail in Game Controls section.
 
 ![Player Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/greentankv1wider.gif)
 
-Enemy tanks will travel throughout the arena based on the state they are in. They have three states: Charge, Flee, and Pause. The enemies will be firing at the Player tank in all states. In Charge, the enemies will move towards the Player tank. In Flee, the enemies will move away from the Player tank. In Pause, they will not move but still fire at the Player tank. The movement restriction for the enemy tanks is the same as the Player tank's motion controls, found in the Game Controls section.
+Enemy tanks will travel throughout the arena based on the state they are in. They have three states: Charge, Flee, and Pause. The enemies will be firing at the Player tank in all states. In Charge, the enemies will move towards the Player tank. In Flee, the enemies will move away from the Player tank. In Pause, they will not move but still fire at the Player tank. The movement restriction for the enemy tanks is the same as the Player tank's motion controls, found in the Game Controls section. Standard tanks move at a normal speed and have 2 hit points. Heavy tanks are slow and have 4 hit points. Drones orbit the Player tank at fast speeds and have one hit point.
 
 ![Enemy Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/bluetankv1wider.gif)
+![Heavy Tank](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/src/main/resources/Images/heavytank.gif)
+![Drone](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Tank_Game/src/main/resources/Images/drone.gif)
 
 Walls will be used to design the arena layout for each level. They will be placed in specific locations determined by which level the Player is currently playing in.
 
@@ -24,7 +26,7 @@ Bullets are the things that destroy the tanks. When a bullet is fired from a tan
 
 ### Game Play
 
-In Tank Attack Arena, the player has control of a tank with a functional rotating cannon. The objective is to survive as many waves of enemy tanks as possible. The waves won't stop until your tank is destroyed. You earn points by defeating enemies and completing a wave. In order to defeat the enemy tanks, you need to maneuver the arena, aim your cannon at them, and fire. If your bullet comes in contact with an enemy, the enemy will be destroyed. The game ends once the player's tank has been destroyed, which only takes one hit from the enemy.
+In Tank Attack Arena, the player has control of a tank with a functional rotating cannon. The objective is to survive as many waves of enemy tanks as possible. The waves won't stop until your tank is destroyed. You earn points by defeating enemies and completing a wave. In order to defeat the enemy tanks, you need to maneuver the arena, aim your cannon at them, and fire. If your bullet comes in contact with an enemy, the enemy will lose health. The game ends once the player's tank has been destroyed, which takes a various number of hits dependant on the difficulty selected.
 
 ### Game Controls
 
@@ -40,11 +42,11 @@ The player will control their tank using the WASD keys and their mouse. WASD wil
 
 ### Difficulty
 
-There will be three difficulties to choose from after selecting "New Game" on the title screen: Easy, Medium, and Hard. Each difficulty will feature more enemy tanks and a certain arena layout. Arena Layout explained below.
+There will be three difficulties to choose from after selecting "New Game" on the title screen: Easy, Medium, and Hard. Each difficulty will feature less health for the player tank and a certain arena layout. Arena Layout explained below.
 
 ### Level Design
 
-The separate level designs are determined by what difficulty is chosen before the game starts. For easy, there will be a simple layout of barriers in the arena that is easily navigable. Medium brings a more complicated and restrictive layout, and Hard will challenge the Player's navigational skills. Enemy tanks will spawn in different locations in each level, as well.
+The separate level designs are determined by what difficulty is chosen before the game starts. For easy, there will be a simple layout of barriers in the arena that is easily navigable. Medium has less cover for the Player to use, and Hard has no cover at all. Enemy tanks will spawn in different locations in each level, as well.
 
 This will be the starting background for each level:
 
@@ -67,7 +69,7 @@ The Cheat Mode for this game will simply not allow the Player tank to die. All b
 
 ### Title Screen
 
-The Title Screen will feature five buttons: New Game, Load Game, Help, About, and High Scores. The New Game button will display a new screen that allows the player to choose which difficulty they desire to play. After choosing their difficulty, it will show another screen that allows the user to customize the tank they will use. After customization, they will have to press the Start button found at the top of the screen which will start the game. The Load Game button will resume the game that was previously being played that had not been finished. The Help button will open the Help Screen, the About button will open the About Screen, and the High Scores button will open the High Scores Screen. Each screen, except the Title Screen, will have a Back button that will display the screen previously shown.
+The Title Screen will feature six buttons: New Game, Load Game, Help, About, High Scores, and Exit. The New Game button will display a new screen that allows the player to choose which difficulty they desire to play. After choosing their difficulty, it will show another screen that allows the user to customize the tank they will use. After customization, they will have to press the Start button found at the top of the screen which will start the game. The Load Game button will resume the game that was previously being played that had not been finished. The Help button will open the Help Screen, the About button will open the About Screen, and the High Scores button will open the High Scores Screen. Exit will close the window. Each screen, except the Title Screen, will have a Back button that will display the screen previously shown.
 
 ### Help Screen
 
@@ -75,11 +77,11 @@ The Help Screen will have explanations for player tank controls, enemy tank beha
 
 ### About Screen
 
-The About Screen will list the developers who made the game and the story of the game.
+The About Screen will list the developers who made the game and credit SFX and music sources.
 
 ### High Score Screen
 
-The High Score Screen will display the highest scores earned from highest to lowest.
+The High Score Screen will display the highest scores earned from highest to lowest sorted by difficulty played.
 
 ### Technical Description
 
