@@ -30,7 +30,7 @@ Power-ups and/or Pick-ups| Optional | Disler | Completed
 # Release Candidate - 29 April 2020
 Feature | Feature Type | Developers Assigned | Development Status
 ------------------|---------------|--------------|--------------
-Advanced Animations | Optional | Pennington | Not Started
+Advanced Animations | Optional | Pennington | Completed
 Variety of Enemy Tanks | Optional | Pennington/James | Completed
 Game Save/Load | Required | Disler | Completed
 ---
