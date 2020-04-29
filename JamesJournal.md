@@ -32,3 +32,4 @@
 | 27/4/2020 | Improved collisions | 2 | 34 |
 | 28/4/2020 | Added Enemy varieties. Fixed health powerup. Added health indicators. Fixed input crashes. | 3.5 | 37.5 |
 | 28/4/2020 | Improved turret images. Team meeting | 3.5 | 41 |
+| 29/4/2020 | Minor bug fixing. | 1 | 42 |
