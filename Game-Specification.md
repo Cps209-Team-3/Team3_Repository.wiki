@@ -32,10 +32,10 @@ In Tank Attack Arena, the player has control of a tank with a functional rotatin
 
 The player will control their tank using the WASD keys and their mouse. WASD will control the direction and movement of the tank itself. The tank will be restricted to moving forwards and backwards and rotating slowly left and right. The mouse will be used to aim the tank's cannon across the arena and to fire the cannon.
 
-* W: Move forward in the direction the tank is pointing
-* S: Move backward from the direction the tank is pointing
-* A: Rotate left (counter-clockwise)
-* D: Rotate right (clockwise)
+* W: Move North
+* S: Move South
+* A: Move West
+* D: Move East
 * Mouse: Cannon aims towards where the cursor is positioned on the game screen
 * Left-Click: Cannon fires a bullet towards the postition of the cursor at the time it was clicked
 * Firing animation: ![Cannon Firing](https://github.com/Cps209-Team-3/Team3_Repository/blob/master/Game%20Images%20and%20Sprites/cannonfiresprites.gif)
